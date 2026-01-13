@@ -1,0 +1,88 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\ProductGame\\260107_\uB514\uC790\uC778\uD328\uD134\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\ProductGame\\260107_\uB514\uC790\uC778\uD328\uD134\\260107_\uB514\uC790\uC778\uD328\uD134\\GameObjects\\PlayerCharacter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:260107_\uB514\uC790\uC778\uD328\uD134\\GameObjects\\PlayerCharacter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\ProductGame\\260107_\uB514\uC790\uC778\uD328\uD134\\260107_\uB514\uC790\uC778\uD328\uD134\\GameObjects\\Potion.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:260107_\uB514\uC790\uC778\uD328\uD134\\GameObjects\\Potion.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\ProductGame\\260107_\uB514\uC790\uC778\uD328\uD134\\260107_\uB514\uC790\uC778\uD328\uD134\\GameObjects\\Wall.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:260107_\uB514\uC790\uC778\uD328\uD134\\GameObjects\\Wall.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\ProductGame\\260107_\uB514\uC790\uC778\uD328\uD134\\260107_\uB514\uC790\uC778\uD328\uD134\\Program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:260107_\uB514\uC790\uC778\uD328\uD134\\Program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 293,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "PlayerCharacter.cs",
+              "DocumentMoniker": "C:\\ProductGame\\260107_\uB514\uC790\uC778\uD328\uD134\\260107_\uB514\uC790\uC778\uD328\uD134\\GameObjects\\PlayerCharacter.cs",
+              "RelativeDocumentMoniker": "260107_\uB514\uC790\uC778\uD328\uD134\\GameObjects\\PlayerCharacter.cs",
+              "ToolTip": "C:\\ProductGame\\260107_\uB514\uC790\uC778\uD328\uD134\\260107_\uB514\uC790\uC778\uD328\uD134\\GameObjects\\PlayerCharacter.cs",
+              "RelativeToolTip": "260107_\uB514\uC790\uC778\uD328\uD134\\GameObjects\\PlayerCharacter.cs",
+              "ViewState": "AgIAAEsAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-13T04:02:53.46Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Potion.cs",
+              "DocumentMoniker": "C:\\ProductGame\\260107_\uB514\uC790\uC778\uD328\uD134\\260107_\uB514\uC790\uC778\uD328\uD134\\GameObjects\\Potion.cs",
+              "RelativeDocumentMoniker": "260107_\uB514\uC790\uC778\uD328\uD134\\GameObjects\\Potion.cs",
+              "ToolTip": "C:\\ProductGame\\260107_\uB514\uC790\uC778\uD328\uD134\\260107_\uB514\uC790\uC778\uD328\uD134\\GameObjects\\Potion.cs",
+              "RelativeToolTip": "260107_\uB514\uC790\uC778\uD328\uD134\\GameObjects\\Potion.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-13T04:02:52.247Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Wall.cs",
+              "DocumentMoniker": "C:\\ProductGame\\260107_\uB514\uC790\uC778\uD328\uD134\\260107_\uB514\uC790\uC778\uD328\uD134\\GameObjects\\Wall.cs",
+              "RelativeDocumentMoniker": "260107_\uB514\uC790\uC778\uD328\uD134\\GameObjects\\Wall.cs",
+              "ToolTip": "C:\\ProductGame\\260107_\uB514\uC790\uC778\uD328\uD134\\260107_\uB514\uC790\uC778\uD328\uD134\\GameObjects\\Wall.cs",
+              "RelativeToolTip": "260107_\uB514\uC790\uC778\uD328\uD134\\GameObjects\\Wall.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-13T04:02:50.379Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\ProductGame\\260107_\uB514\uC790\uC778\uD328\uD134\\260107_\uB514\uC790\uC778\uD328\uD134\\Program.cs",
+              "RelativeDocumentMoniker": "260107_\uB514\uC790\uC778\uD328\uD134\\Program.cs",
+              "ToolTip": "C:\\ProductGame\\260107_\uB514\uC790\uC778\uD328\uD134\\260107_\uB514\uC790\uC778\uD328\uD134\\Program.cs",
+              "RelativeToolTip": "260107_\uB514\uC790\uC778\uD328\uD134\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-13T00:32:19.994Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

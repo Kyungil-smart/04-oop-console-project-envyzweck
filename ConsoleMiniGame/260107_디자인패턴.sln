@@ -1,0 +1,16 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "260107_디자인패턴", "260107_디자인패턴\260107_디자인패턴.csproj", "{423A02D6-37E7-4918-9A6F-B18C151E50CC}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{423A02D6-37E7-4918-9A6F-B18C151E50CC}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{423A02D6-37E7-4918-9A6F-B18C151E50CC}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{423A02D6-37E7-4918-9A6F-B18C151E50CC}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{423A02D6-37E7-4918-9A6F-B18C151E50CC}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal

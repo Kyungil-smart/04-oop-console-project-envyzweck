@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v10.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v10.0": {
+      "260107_디자인패턴/1.0.0": {
+        "runtime": {
+          "260107_디자인패턴.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "260107_디자인패턴/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}
